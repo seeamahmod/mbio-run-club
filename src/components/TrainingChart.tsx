@@ -15,11 +15,15 @@ export function TrainingChart() {
   const up = (change(w) ?? 0) >= 0;
   const next = nextRun(w);
 
-  // Keeps the chosen bar in view when the chart is wider than its card.
+  // Keeps the chosen bar in view when the chart is wider than its card. The first time only if it would be hidden.
   useEffect(() => {
-    if (!moved.current) return;
     const el = rail.current!;
     const bar = el.children[n - 1] as HTMLElement;
+    const hidden = bar.offsetLeft + bar.offsetWidth > el.clientWidth + el.scrollLeft + 1;
+    if (!moved.current) {
+      if (hidden) el.scrollLeft = bar.offsetLeft + bar.offsetWidth - el.clientWidth;
+      return;
+    }
     const left = bar.offsetLeft - (el.clientWidth - bar.offsetWidth) / 2;
     el.scrollTo({ left, behavior: prefersReducedMotion() ? "auto" : "smooth" });
   }, [n]);
@@ -31,7 +35,7 @@ export function TrainingChart() {
 
   return (
     <div className="flex w-full flex-col gap-7 rounded-card border border-edge bg-panel p-5 sm:px-8 sm:py-7">
-      <div className="flex min-h-[53px] items-center justify-between gap-4" aria-live="polite">
+      <div className="flex min-h-[53px] justify-between gap-x-4 gap-y-3 max-sm:flex-col max-sm:items-start sm:items-center" aria-live="polite">
         <div className="flex flex-col gap-0.5">
           <p className="t-small font-medium text-ash">Half marathon plan · week {n} of 12</p>
           <p className="t-title max-sm:text-[24px]">{total(w)} km this week</p>

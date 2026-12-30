@@ -27,7 +27,7 @@ export function ShopPage() {
             {shown.map((i) => (
               <li key={i.slug}>
                 <Link to={itemPath(i)} className="group block">
-                  <span className="relative block aspect-[4/5] overflow-hidden rounded-card bg-line">
+                  <span className="relative block aspect-square overflow-hidden rounded-card bg-line">
                     <Photo name={i.photo} alt={i.alt} sizes="(width >= 1024px) 430px, (width >= 480px) 48vw, 100vw" className="transition-transform duration-700 ease-out-soft group-hover:scale-[1.03]" />
                   </span>
                   <span className="mt-4 flex items-baseline justify-between gap-4">

@@ -9,7 +9,8 @@ export type Story = {
   iso: string;
   minutes: number;
   author: string;
-  authorSlug: string;
+  /** Only captains have a page of their own */
+  authorSlug?: string;
   photo: PhotoName;
   alt: string;
   excerpt: string;
@@ -135,7 +136,6 @@ export const stories: Story[] = [
     iso: "2026-03-23",
     minutes: 3,
     author: "Amani W., member",
-    authorSlug: "akinyi",
     photo: "pair",
     alt: "A daughter and her father in running caps, looking ahead",
     excerpt: "I invited him to be polite. He bought a cap. Now he sends me the weather forecast at 04:50.",

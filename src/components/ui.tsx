@@ -57,7 +57,7 @@ export const SectionHead = ({ label, title, children }: { label: string; title: 
   <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end lg:gap-10">
     <div className="flex max-w-[760px] flex-col gap-5">
       <Eyebrow>{label}</Eyebrow>
-      <h2 className="t-h2">{title}</h2>
+      <h2 className="t-h2 text-balance">{title}</h2>
     </div>
     {children && <div className="flex w-full max-w-[520px] flex-col gap-6 lg:w-[400px] lg:shrink-0">{children}</div>}
   </div>
@@ -93,7 +93,7 @@ export const FactList = ({ facts, className = "" }: { facts: readonly Fact[]; cl
   <dl className={`border-t border-line ${className}`}>
     {facts.map((f) => (
       <div key={f.label} className="flex justify-between gap-6 border-b border-line py-4">
-        <dt className="text-slate">{f.label}</dt>
+        <dt className="shrink-0 text-slate">{f.label}</dt>
         <dd className="text-right font-semibold">{f.value}</dd>
       </div>
     ))}

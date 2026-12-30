@@ -4,12 +4,16 @@ import { Photo } from "../components/Photo";
 import { RsvpForm } from "../components/RsvpForm";
 import { RunRow } from "../components/RunRow";
 import { Checklist, ConceptNote, Eyebrow, MoreLink, PaceChip } from "../components/ui";
+import { photo } from "../data/photos";
 import { runBySlug, runs } from "../data/runs";
 import { NotFound } from "./NotFound";
 
 export function RunPage() {
   const run = runBySlug(useParams().slug ?? "");
   if (!run) return <NotFound />;
+  // Groups of people need a wide frame, single runners stand beside the text.
+  const { width, height } = photo(run.photo);
+  const wide = width > height * 1.4;
   const facts = [
     { icon: ClockIcon, label: "When", value: run.when },
     { icon: RouteIcon, label: "Distance", value: run.distance },
@@ -20,11 +24,11 @@ export function RunPage() {
   return (
     <>
       <section className="pt-6 pb-18 lg:pt-10 lg:pb-30">
-        <div className="wrap grid items-stretch gap-8 lg:grid-cols-[1fr_560px] lg:gap-16">
+        <div className={`wrap grid grid-cols-1 ${wide ? "gap-10" : "items-stretch gap-8 lg:grid-cols-[1fr_560px] lg:gap-16"}`}>
           <div className="flex flex-col justify-between gap-10 lg:py-6">
             <div className="flex flex-col items-start gap-5">
               <Eyebrow>{run.slot === "special" ? "Special run" : "Weekly run"}</Eyebrow>
-              <h1 className="t-h1 lg:max-desk:text-[64px]">{run.title}</h1>
+              <h1 className="t-h1">{run.title}</h1>
               <p className="t-lead max-w-[560px] text-slate">{run.lead}</p>
               <div className="flex flex-wrap gap-1.5">
                 {run.chips.map((c) => (
@@ -44,14 +48,14 @@ export function RunPage() {
               ))}
             </dl>
           </div>
-          <div data-scale className="relative aspect-[4/5] overflow-hidden rounded-panel max-lg:aspect-[4/3] max-sm:aspect-square">
-            <Photo name={run.photo} priority alt={run.alt} sizes="(width >= 1024px) 560px, 100vw" position={run.photo === "hero" ? "44% 50%" : run.photo === "city" ? "50% 50%" : undefined} />
+          <div data-scale className={`relative overflow-hidden rounded-panel ${wide ? "aspect-[4/3] sm:aspect-[16/9] lg:aspect-auto lg:h-[600px]" : "aspect-[4/5] max-lg:aspect-[4/3] max-sm:aspect-square"}`}>
+            <Photo name={run.photo} priority alt={run.alt} sizes={wide ? "(width >= 1366px) 1320px, 140vw" : "(width >= 1024px) 560px, 100vw"} />
           </div>
         </div>
       </section>
 
       <section className="section-y bg-white">
-        <div className="wrap grid gap-14 lg:grid-cols-[1fr_1fr] lg:gap-20">
+        <div className="wrap grid grid-cols-1 gap-14 lg:grid-cols-[1fr_1fr] lg:gap-20">
           <div>
             <h2 className="t-h3">How it unfolds</h2>
             <ol className="mt-8">
@@ -88,7 +92,7 @@ export function RunPage() {
       </section>
 
       <section className="section-y">
-        <div className="wrap grid gap-10 lg:grid-cols-[1fr_600px] lg:gap-16">
+        <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[1fr_600px] lg:gap-16">
           <div className="flex flex-col gap-10">
             <div>
               <h2 className="t-h3">What to bring</h2>

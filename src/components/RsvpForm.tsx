@@ -77,11 +77,8 @@ export function RsvpForm({ cta, when, place, going, allow, start = "social" }: P
         </div>
       </fieldset>
       <div>
-        <label htmlFor={`${id}-name`} className="sr-only">
-          Your first name
-        </label>
         <input
-          id={`${id}-name`}
+          aria-label="Your first name"
           value={name}
           onChange={(e) => {
             setName(e.target.value);

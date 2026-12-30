@@ -65,7 +65,7 @@ export function RacesPage() {
         </div>
       </section>
       <section className="section-y bg-white">
-        <div className="wrap grid gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
+        <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
           <div className="flex flex-col gap-4">
             <h2 className="t-h3">Three real ones to look up</h2>
             <p className="text-slate">Kenya has plenty of real races. These are big and well known. Dates, distances and entry rules are on the organisers' own pages, so check there.</p>
@@ -75,7 +75,7 @@ export function RacesPage() {
               <li key={r.name} className="border-t border-line py-6">
                 <h3 className="t-item">{r.name}</h3>
                 <p className="mt-1 text-slate">
-                  {r.text} It is {r.when}.
+                  {r.text} {r.when}.
                 </p>
               </li>
             ))}

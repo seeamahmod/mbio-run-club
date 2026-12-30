@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Filter } from "../components/Filter";
 import { PageHead } from "../components/PageHead";
 import { Photo } from "../components/Photo";
-import { ConceptNote } from "../components/ui";
+import { ConceptNote, MoreLink } from "../components/ui";
 import { stories, storyPath, topics } from "../data/stories";
 
 type Pick = (typeof topics)[number] | "all";
@@ -54,6 +54,12 @@ export function StoriesPage() {
                 </article>
               </li>
             ))}
+            {pick === "all" && (
+              <li className="flex aspect-[4/3] flex-col items-start justify-between rounded-card bg-white p-7 max-sm:aspect-auto max-sm:gap-8">
+                <p className="t-quote">Something happened to you at kilometre nine? We would like to hear it.</p>
+                <MoreLink to="/contact">Tell a captain</MoreLink>
+              </li>
+            )}
           </ul>
           <ConceptNote>Stories, people and numbers are invented for this concept club. Tips about height, rain and shoes are general and not medical advice.</ConceptNote>
         </div>

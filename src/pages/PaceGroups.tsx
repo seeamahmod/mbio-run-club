@@ -23,7 +23,7 @@ export const PaceGroupsPage = () => (
       </ul>
     </section>
     <section className="section-y bg-white">
-      <div className="wrap grid gap-12 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <div className="wrap grid grid-cols-1 gap-12 lg:grid-cols-[400px_1fr] lg:gap-24">
         <div className="flex flex-col gap-5">
           <h2 className="t-h3">Twelve kilometres, four arrival times</h2>
           <p className="t-lead text-slate">On Saturday every group starts at 06:00. Twenty-four minutes lie between the first and the last runner. That is exactly how long the chai needs.</p>
@@ -51,7 +51,7 @@ export const PaceGroupsPage = () => (
     <section className="section-y">
       <div className="wrap flex flex-col gap-10">
         <h2 className="t-h3">Side by side</h2>
-        <div tabIndex={0} role="region" aria-label="Table of the four pace groups" className="-mx-5 overflow-x-auto px-5 md:mx-0 md:px-0">
+        <div tabIndex={0} role="region" aria-label="Table of the four pace groups" className="relative -mx-5 overflow-x-auto px-5 md:mx-0 md:px-0">
           <table className="w-full min-w-[860px] table-fixed border-separate border-spacing-0 text-left">
             <thead>
               <tr>

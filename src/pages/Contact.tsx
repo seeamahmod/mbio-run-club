@@ -35,7 +35,7 @@ export function ContactPage() {
     <>
       <PageHead label="Contact" title="Jambo. What would you like to know?" lead="Captains answer after their own run, so usually with chai in one hand." />
       <section className="pb-18 lg:pb-30">
-        <div className="wrap grid gap-10 lg:grid-cols-[1fr_440px] lg:gap-16">
+        <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[1fr_440px] lg:gap-16">
           <div className="rounded-panel bg-white p-6 sm:p-10">
             {done ? (
               <FormResult
@@ -82,7 +82,7 @@ export function ContactPage() {
         </div>
       </section>
       <section id="follow" className="section-y scroll-mt-16 bg-white">
-        <div className="wrap grid gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
+        <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
           <div className="flex flex-col gap-4">
             <h2 className="t-h3">Follow along</h2>
             <p className="text-slate">In real life the club would live in these four places. As a concept it has no accounts, so there is nothing to click here.</p>

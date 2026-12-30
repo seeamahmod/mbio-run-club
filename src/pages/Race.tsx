@@ -34,13 +34,13 @@ export function RacePage() {
               </div>
             </div>
             <div data-scale className={`relative overflow-hidden max-lg:order-first ${height >= width ? "aspect-square" : "aspect-[4/3] lg:min-h-full"}`}>
-              <Photo name={race.photo} priority alt={race.alt} sizes="(width >= 1024px) 1100px, 140vw" position={race.photo === "sunrise" ? "78% 50%" : undefined} />
+              <Photo name={race.photo} priority alt={race.alt} sizes="(width >= 1024px) 1100px, 140vw" />
             </div>
           </div>
         </div>
       </section>
       <section className="section-y">
-        <div className="wrap grid gap-12 lg:grid-cols-[1fr_420px] lg:gap-24">
+        <div className="wrap grid grid-cols-1 gap-12 lg:grid-cols-[1fr_420px] lg:gap-24">
           <div className="flex flex-col gap-12">
             <div className="t-lead flex max-w-[680px] flex-col gap-4">
               {race.about.map((p) => (
@@ -78,7 +78,7 @@ export function RacePage() {
                 { label: "Good for", value: race.good },
               ]}
             />
-            <ButtonLink to={race.prepare.to} className="w-full justify-between whitespace-normal">
+            <ButtonLink to={race.prepare.to} className="w-full justify-between whitespace-normal!">
               {race.prepare.label}
             </ButtonLink>
             <ConceptNote>An invented race with a sample date. There is no entry form, because there is no race.</ConceptNote>

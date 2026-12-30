@@ -16,7 +16,7 @@ export function CaptainPage() {
   return (
     <>
       <section className="pt-10 pb-18 lg:pt-16 lg:pb-30">
-        <div className="wrap grid gap-10 lg:grid-cols-[1fr_480px] lg:gap-20">
+        <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[1fr_480px] lg:gap-20">
           <div className="flex flex-col gap-8">
             <div className="flex flex-col gap-5">
               <Eyebrow>{captain.role}</Eyebrow>

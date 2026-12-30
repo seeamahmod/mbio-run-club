@@ -24,12 +24,11 @@ export function RunsPage() {
   const rows = week(slot).filter((r) => pick === "all" || r.groups.includes(pick));
   return (
     <>
-      <PageHead label="Weekly runs" title="Four mornings, evenings and one forest." lead="Tuesday on the track, Thursday uphill, Saturday in Karura, Sunday very slowly. Turn up to one or to all of them.">
+      <PageHead label="Weekly runs" title="Three mornings, one evening, one forest." lead="Tuesday on the track, Thursday uphill, Saturday in Karura, Sunday very slowly. Turn up to one or to all of them.">
         <WeekTabs slot={slot} setSlot={setSlot} />
       </PageHead>
-      <section className="pb-18 lg:pb-30">
+      <section aria-label="Schedule" className="pb-18 lg:pb-30">
         <div className="wrap flex flex-col gap-6">
-          <h2 className="sr-only">Schedule</h2>
           <Filter label="Show runs for" value={pick} onChange={setPick} options={options} />
           <ul key={slot + pick} aria-live="polite" className="panel-in flex flex-col gap-2 lg:min-h-[476px]">
             {rows.map((run) => (
@@ -49,11 +48,11 @@ export function RunsPage() {
           <ul data-stagger className="grid gap-5 lg:grid-cols-2">
             {specials.map((run) => (
               <li key={run.slug}>
-                <Link to={runPath(run)} className="group/btn grid h-full overflow-hidden rounded-card bg-fog sm:grid-cols-[240px_1fr]">
-                  <span className="relative min-h-[240px] sm:min-h-[300px]">
-                    <Photo name={run.photo} alt={run.alt} sizes="(width >= 640px) 420px, 100vw" />
+                <Link to={runPath(run)} className="flex h-full flex-col overflow-hidden rounded-card bg-fog transition-colors duration-300 hover:bg-sky">
+                  <span className="relative aspect-[3/2] sm:aspect-[2/1]">
+                    <Photo name={run.photo} alt={run.alt} sizes="(width >= 1024px) 760px, 116vw" />
                   </span>
-                  <span className="flex flex-col gap-3 p-6 sm:p-7">
+                  <span className="flex grow flex-col gap-2 p-6 sm:p-7">
                     <span className="t-small font-medium text-slate">{run.when}</span>
                     <span className="t-title">{run.title}</span>
                     <span className="text-slate">{run.detail}</span>
@@ -70,7 +69,7 @@ export function RunsPage() {
         </div>
       </section>
       <section className="section-y">
-        <div className="wrap grid gap-12 lg:grid-cols-[400px_1fr] lg:gap-24">
+        <div className="wrap grid grid-cols-1 gap-12 lg:grid-cols-[400px_1fr] lg:gap-24">
           <div className="flex flex-col items-start gap-6">
             <h2 className="t-h3">The same three things, every single time</h2>
             <ButtonLink to="/first-run" tone="ink">

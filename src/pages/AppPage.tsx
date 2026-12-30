@@ -7,7 +7,7 @@ import { appFeatures, appPrivacy, appScreens } from "../data/club";
 export const AppPage = () => (
   <>
     <section className="overflow-hidden pt-10 pb-18 lg:pt-16 lg:pb-30">
-      <div className="wrap grid items-center gap-12 lg:grid-cols-[1fr_560px] lg:gap-20 max-desk:lg:grid-cols-[1fr_480px] max-desk:lg:gap-10">
+      <div className="wrap grid grid-cols-1 items-center gap-12 lg:grid-cols-[1fr_560px] lg:gap-20 max-desk:lg:grid-cols-[1fr_480px] max-desk:lg:gap-10">
         <div className="flex flex-col gap-6">
           <Eyebrow>The Mbio app, a concept</Eyebrow>
           <h1 className="t-h1">An app that wants you to put the phone away.</h1>
@@ -20,7 +20,7 @@ export const AppPage = () => (
       </div>
     </section>
     <section className="on-dark section-y bg-ink text-white">
-      <ol className="wrap grid gap-12 lg:grid-cols-3 lg:gap-14">
+      <ol className="wrap grid grid-cols-1 gap-12 lg:grid-cols-3 lg:gap-14">
         {appScreens.map((s) => (
           <li key={s.title} className="border-t border-edge pt-6">
             <h2 className="t-h3">{s.title}</h2>
@@ -30,7 +30,7 @@ export const AppPage = () => (
       </ol>
     </section>
     <section className="section-y bg-white">
-      <div className="wrap grid items-center gap-12 lg:grid-cols-2 lg:gap-20">
+      <div className="wrap grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-20">
         <div data-scale className="relative aspect-[5/4] overflow-hidden rounded-panel">
           <Photo name="high-five" alt="Two runners jumping to clap hands on a forest trail" sizes="(width >= 1024px) 620px, 100vw" />
         </div>
@@ -51,7 +51,7 @@ export const AppPage = () => (
       </div>
     </section>
     <section className="section-y">
-      <div className="wrap grid gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
         <h2 className="t-h3">Fair questions about an app that is not there</h2>
         <Accordion items={appPrivacy} tone="bg-white" />
       </div>

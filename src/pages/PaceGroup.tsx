@@ -13,7 +13,7 @@ export function PaceGroupPage() {
   return (
     <>
       <section className="pt-6 pb-18 lg:pt-10 lg:pb-30">
-        <div className="wrap grid gap-10 lg:grid-cols-[500px_1fr] lg:gap-20">
+        <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[500px_1fr] lg:gap-20">
           <div data-scale className="relative aspect-[4/5] overflow-hidden rounded-panel max-lg:max-h-[620px] max-lg:w-full">
             <Photo name={group.photo} priority alt={group.alt} sizes="(width >= 1024px) 500px, 100vw" />
           </div>
@@ -39,7 +39,7 @@ export function PaceGroupPage() {
         </div>
       </section>
       <section className="section-y bg-white">
-        <div className="wrap grid gap-14 lg:grid-cols-2 lg:gap-20">
+        <div className="wrap grid grid-cols-1 gap-14 lg:grid-cols-2 lg:gap-20">
           <div>
             <h2 className="t-h3">This is your group if</h2>
             <Checklist items={group.yours} className="t-lead mt-6 gap-4" />

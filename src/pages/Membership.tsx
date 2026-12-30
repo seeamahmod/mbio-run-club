@@ -25,7 +25,7 @@ export const MembershipPage = () => (
   <>
     <PageHead label="Membership" title="You are in. Paying is for extras." lead="Most of our runners never pay a shilling. Some want a plan, a test and a cheaper hoodie. A few want a coach who calls." />
     <section className="pb-18 lg:pb-30">
-      <div className="wrap grid items-stretch gap-4 md:gap-5 lg:grid-cols-3">
+      <div className="wrap grid grid-cols-1 items-stretch gap-4 md:gap-5 lg:grid-cols-3">
         {plans.map((p) => (
           <div key={p.id} className="flex flex-col gap-4 [&>article]:grow [&>article:not(.on-dark)]:bg-white [&>article:not(.on-dark)_a]:bg-fog">
             <PlanCard plan={p} />
@@ -37,7 +37,7 @@ export const MembershipPage = () => (
     <section className="section-y bg-white">
       <div className="wrap">
         <h2 className="t-h2s">Line by line</h2>
-        <div tabIndex={0} role="region" aria-label="Comparison of the three memberships" className="mt-10 -mx-5 overflow-x-auto px-5 md:mx-0 md:px-0">
+        <div tabIndex={0} role="region" aria-label="Comparison of the three memberships" className="relative mt-10 -mx-5 overflow-x-auto px-5 md:mx-0 md:px-0">
           <table className="w-full min-w-[720px] table-fixed border-separate border-spacing-0 text-left">
             <thead>
               <tr>
@@ -80,7 +80,7 @@ export const MembershipPage = () => (
       </div>
     </section>
     <section className="section-y">
-      <div className="wrap grid gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
         <div className="flex flex-col items-start gap-5">
           <h2 className="t-h3">Before you get your phone out</h2>
           <MoreLink to="/faq">All questions</MoreLink>

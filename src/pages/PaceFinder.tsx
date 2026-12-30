@@ -39,7 +39,7 @@ export function PaceFinderPage() {
     <>
       <PageHead label="Pace finder" title="One time in, one group out." lead="Type in a recent 5K or 10K. No account, no email, no judgement. The sums stay in your browser." />
       <section className="pb-18 lg:pb-30">
-        <div className="wrap grid gap-5 lg:grid-cols-2">
+        <div className="wrap grid grid-cols-1 gap-5 lg:grid-cols-2">
           <form ref={form} onSubmit={submit} noValidate className="flex flex-col gap-8 rounded-panel bg-white p-6 sm:p-10">
             <h2 className="t-h3">Your recent run</h2>
             <Choices

@@ -77,7 +77,7 @@ export function ItemPage() {
   return (
     <>
       <section className="pt-6 pb-18 lg:pt-10 lg:pb-30">
-        <div className="wrap grid gap-10 lg:grid-cols-[660px_1fr] lg:gap-16 max-desk:lg:grid-cols-2 max-desk:lg:gap-10">
+        <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[660px_1fr] lg:gap-16 max-desk:lg:grid-cols-2 max-desk:lg:gap-10">
           <div className="relative aspect-square overflow-hidden rounded-panel bg-line lg:sticky lg:top-28 lg:self-start">
             <Photo name={item.photo} priority alt={item.alt} sizes="(width >= 1024px) 660px, 100vw" />
           </div>

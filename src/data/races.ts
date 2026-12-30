@@ -172,7 +172,7 @@ export const raceBySlug = (slug: string) => races.find((r) => r.slug === slug);
 
 /** Real events, named only. Dates and distances belong to their organisers. */
 export const realRaces = [
-  { name: "Lewa Safari Marathon", when: "usually in June", text: "Run on a wildlife conservancy north of Mount Kenya." },
-  { name: "Nairobi City Marathon", when: "held in June in 2026", text: "Uses the Nairobi Expressway for part of the route." },
-  { name: "Standard Chartered Nairobi Marathon", when: "usually in October", text: "The big city race of the year, with several distances." },
+  { name: "Lewa Safari Marathon", when: "Usually in June", text: "Run on a wildlife conservancy north of Mount Kenya." },
+  { name: "Nairobi City Marathon", when: "Held in June in 2026", text: "Uses the Nairobi Expressway for part of the route." },
+  { name: "Standard Chartered Nairobi Marathon", when: "Usually in October", text: "The big city race of the year, with several distances." },
 ];

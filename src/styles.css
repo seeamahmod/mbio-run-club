@@ -47,7 +47,7 @@
 }
 
 /* Type scale from the design, fluid below the desktop layout. */
-@utility t-hero { font-weight: 500; font-size: clamp(2.875rem, 1.05rem + 7.6vw, 6.75rem); line-height: 1; letter-spacing: -0.06em; }
+@utility t-hero { font-weight: 500; font-size: clamp(2.25rem, 11vw, 6.75rem); line-height: 1; letter-spacing: -0.06em; }
 @utility t-h1 { font-weight: 500; font-size: clamp(2.625rem, 1.5rem + 4.6vw, 5.5rem); line-height: 1.02; letter-spacing: -0.055em; text-wrap: balance; }
 @utility t-h2 { font-weight: 500; font-size: clamp(2.125rem, 1.35rem + 3.3vw, 4rem); line-height: 1.12; letter-spacing: -0.04em; }
 @utility t-h2s { font-weight: 500; font-size: clamp(2.125rem, 1.45rem + 2.7vw, 3.5rem); line-height: 1.12; letter-spacing: -0.04em; }

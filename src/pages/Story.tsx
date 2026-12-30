@@ -21,9 +21,13 @@ export function StoryPage() {
             <h1 className="t-h1 lg:text-[72px]">{story.title}</h1>
             <p className="t-lead max-w-[600px] text-slate">{story.excerpt}</p>
             <p className="t-small text-slate">
-              <Link to={`/captains/${story.authorSlug}`} className="prose-link">
-                {story.author}
-              </Link>{" "}
+              {story.authorSlug ? (
+                <Link to={`/captains/${story.authorSlug}`} className="prose-link">
+                  {story.author}
+                </Link>
+              ) : (
+                story.author
+              )}{" "}
               · {story.date} · {story.minutes} minutes
             </p>
           </div>
@@ -42,7 +46,7 @@ export function StoryPage() {
               </section>
             ))}
             <blockquote className="t-h3 border-l-4 border-blue pl-6">“{story.quote}”</blockquote>
-            <ButtonLink to={story.link.to} className="self-start max-sm:w-full max-sm:justify-between max-sm:whitespace-normal">
+            <ButtonLink to={story.link.to} className="self-start max-sm:w-full max-sm:justify-between max-sm:whitespace-normal!">
               {story.link.label}
             </ButtonLink>
             <p className="t-small text-slate">An invented story for a concept club.</p>
@@ -55,9 +59,9 @@ export function StoryPage() {
           <ul className="grid gap-5 md:grid-cols-2">
             {more.map((s) => (
               <li key={s.slug}>
-                <Link to={storyPath(s)} className="grid h-full grid-cols-[112px_1fr] items-center gap-5 rounded-card bg-fog p-3 pr-6 transition-colors duration-300 hover:bg-sky sm:grid-cols-[168px_1fr]">
-                  <span className="relative aspect-square overflow-hidden rounded-item">
-                    <Photo name={s.photo} alt={s.alt} sizes="220px" />
+                <Link to={storyPath(s)} className="grid h-full grid-cols-[112px_1fr] items-center gap-5 rounded-card bg-fog p-3 pr-6 transition-colors duration-300 hover:bg-sky sm:grid-cols-[210px_1fr]">
+                  <span className="relative aspect-[5/4] overflow-hidden rounded-item">
+                    <Photo name={s.photo} alt={s.alt} sizes="280px" />
                   </span>
                   <span>
                     <span className="t-small block text-slate">{s.topic}</span>

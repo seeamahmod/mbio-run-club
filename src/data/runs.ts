@@ -144,7 +144,7 @@ export const runs: Run[] = [
       { at: "07:20", text: "Last runner in. We mean it: nobody pours chai before that" },
       { at: "07:30", text: "Chai, mandazi and a full report of who dates whom" },
     ],
-    bring: ["A headlamp or phone light for the first kilometres", "Water, it is a warm forest by seven", "Fifty shillings and an appetite"],
+    bring: ["A headlamp or phone light for the first kilometres", "Water, it is a warm forest by seven", "Your own mug and an appetite"],
   },
   {
     slug: "arboretum-recovery-jog",

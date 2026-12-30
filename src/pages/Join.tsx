@@ -69,7 +69,7 @@ export function JoinPage() {
 
   return (
     <section className="pt-10 pb-18 lg:pt-16 lg:pb-30">
-      <div className="wrap grid gap-10 lg:grid-cols-[1fr_620px] lg:gap-16">
+      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[1fr_620px] lg:gap-16">
         <div className="flex flex-col gap-10">
           <div className="flex flex-col gap-5">
             <Eyebrow>Join</Eyebrow>

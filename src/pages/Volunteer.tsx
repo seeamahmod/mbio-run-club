@@ -36,7 +36,7 @@ export function VolunteerPage() {
     <>
       <PageHead label="Volunteer" title="The run needs people who stand still." lead="A club that costs nothing runs on hands. Two hours a month is plenty. You will be paid in chai at a generous rate." />
       <section className="pb-18 lg:pb-30">
-        <ul data-stagger className="wrap grid gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3">
+        <ul data-stagger className="wrap grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-5 lg:grid-cols-3">
           {roles.map((r) => (
             <li key={r.id} className="flex flex-col gap-3 rounded-card bg-white p-7">
               <p className="t-small font-medium text-slate">{r.time}</p>
@@ -51,7 +51,7 @@ export function VolunteerPage() {
         </ul>
       </section>
       <section id="raise-a-hand" className="section-y scroll-mt-16 bg-white">
-        <div className="wrap grid gap-10 lg:grid-cols-[520px_1fr] lg:gap-20">
+        <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[520px_1fr] lg:gap-20">
           <div className="relative aspect-[4/5] overflow-hidden rounded-panel max-lg:aspect-[4/3] max-lg:w-full">
             <Photo name="behind" alt="Three runners seen from behind at dusk" sizes="(width >= 1024px) 520px, 100vw" />
           </div>

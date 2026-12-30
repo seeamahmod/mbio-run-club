@@ -6,7 +6,7 @@ export const SafetyPage = () => (
   <>
     <PageHead label="Safety" title="Everybody who starts, finishes." lead="We run early, sometimes in the dark, in a big city and in a real forest. These are the habits that keep it boring in the good way." />
     <section className="pb-18 lg:pb-30">
-      <div className="wrap grid gap-10 lg:grid-cols-[260px_1fr] lg:gap-20">
+      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[260px_1fr] lg:gap-20">
         <nav aria-label="On this page" className="lg:sticky lg:top-28 lg:self-start">
           <ul className="flex flex-wrap gap-2 lg:flex-col lg:gap-0">
             {safety.map((s) => (
@@ -32,7 +32,7 @@ export const SafetyPage = () => (
       </div>
     </section>
     <section className="on-dark section-y bg-blue text-white">
-      <div className="wrap grid gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
         <h2 className="t-h2s">How we treat each other</h2>
         <ul>
           {behaviour.map((b) => (

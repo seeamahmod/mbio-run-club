@@ -4,7 +4,7 @@ import { appFeatures } from "../data/club";
 
 export const AppSection = () => (
   <section data-section="09" className="section-y overflow-hidden">
-    <div className="wrap grid items-center gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,500px)] lg:gap-10 desk:grid-cols-[680px_560px] desk:gap-20">
+    <div className="wrap grid grid-cols-1 items-center gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,500px)] lg:gap-10 desk:grid-cols-[680px_560px] desk:gap-20">
       <div className="flex flex-col gap-8">
         <div className="flex max-w-[560px] flex-col gap-5">
           <Eyebrow>06 / The Mbio app</Eyebrow>
