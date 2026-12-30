@@ -39,13 +39,3 @@ export function Photo({ name, alt, sizes, className = "", priority = false, posi
     </picture>
   );
 }
-
-/** A photo at its own proportions, so nothing is cut. */
-export function WholePhoto({ className = "", ...rest }: Props) {
-  const { width, height } = photo(rest.name);
-  return (
-    <div className={`relative overflow-hidden rounded-card bg-paper ${className}`} style={{ aspectRatio: `${width} / ${height}` }}>
-      <Photo {...rest} />
-    </div>
-  );
-}

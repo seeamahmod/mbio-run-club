@@ -21,9 +21,15 @@
   --color-ember: #c2401d;
   --color-leaf: #0f7a48;
   --color-green: #18a565;
+  --color-coral: #ff9c7e;
+  --color-mist: #aeb6c2;
+  --color-pearl: #d5d9e0;
   --color-violet: #7a5af8;
   --color-mint: #5bd99a;
   --color-moss: #12301f;
+  --color-night: #0b1438;
+  --color-dusk: #1b2350;
+  --color-plum: #3a2140;
 
   --font-sans: "Inter Variable", "Arial", sans-serif;
 
@@ -110,7 +116,7 @@
 }
 
 /* Dawn: the hero photo starts before sunrise and warms to its real colours. */
-.dawn { opacity: 0; background: linear-gradient(180deg, #0a1230 0%, #101a3a 55%, #1a1a2c 100%); }
+.dawn { opacity: 0; background: linear-gradient(180deg, var(--color-night) 0%, var(--color-dusk) 55%, var(--color-ink) 100%); }
 @keyframes dawn { 0% { opacity: 0.62; } 12% { opacity: 0.62; } 100% { opacity: 0; } }
 html.fx .dawn { animation: dawn 1.15s cubic-bezier(0.4, 0, 0.3, 1) both; }
 

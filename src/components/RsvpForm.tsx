@@ -91,7 +91,7 @@ export function RsvpForm({ cta, when, place, going, allow, start = "social" }: P
           aria-describedby={`${id}-error`}
           className={`h-13 w-full rounded-full border bg-panel px-5 text-white transition-colors placeholder:text-ash placeholder:opacity-100 focus:border-ash ${error ? "border-orange" : "border-edge"}`}
         />
-        <p id={`${id}-error`} className="t-small mt-2 text-[#ff9c7e] empty:hidden">
+        <p id={`${id}-error`} className="t-small mt-2 text-coral empty:hidden">
           {error}
         </p>
       </div>

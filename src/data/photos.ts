@@ -33,5 +33,4 @@ export const focus: Partial<Record<PhotoName, string>> = {
   behind: "50% 14%",
   "track-dusk": "50% 0%",
   blade: "50% 20%",
-  "park-man": "38% 50%",
 };

@@ -51,7 +51,7 @@ export function TrainingChart() {
               <span
                 data-bar
                 style={{ height: week.bar }}
-                className={`w-full rounded-lg transition-colors duration-300 peer-focus-visible:outline-2 peer-focus-visible:-outline-offset-2 peer-focus-visible:outline-white ${on ? "bg-blue" : "bg-bar group-hover/bar:bg-[#4a5262]"}`}
+                className={`w-full rounded-lg transition-colors duration-300 peer-focus-visible:outline-2 peer-focus-visible:-outline-offset-2 peer-focus-visible:outline-white ${on ? "bg-blue" : "bg-bar group-hover/bar:bg-slate"}`}
               />
               <span className={`t-tiny ${on ? "text-white" : "text-ash"}`}>W{week.n}</span>
             </label>

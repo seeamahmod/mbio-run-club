@@ -19,7 +19,7 @@ export function Sunrise() {
   );
   return (
     <div ref={ref} aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden opacity-0">
-      <span className="absolute inset-0 bg-linear-to-b from-[#0b1438] via-[#1b2350] to-[#3a2140]" />
+      <span className="absolute inset-0 bg-linear-to-b from-night via-dusk to-plum" />
       <span className="absolute top-[38%] left-[-22%] aspect-square w-[95%] rounded-full bg-[radial-gradient(circle,rgb(255_214_140/0.95)_0%,rgb(255_160_84/0.55)_24%,rgb(255_140_80/0)_66%)] mix-blend-screen" />
     </div>
   );

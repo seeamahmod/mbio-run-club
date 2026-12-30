@@ -1,7 +1,7 @@
 import { Photo } from "../components/Photo";
 import { SectionHead } from "../components/ui";
 
-const frame = "relative overflow-hidden rounded-card bg-[#aeb6c2]";
+const frame = "relative overflow-hidden rounded-card bg-mist";
 
 export const Community = () => (
   <section data-section="07" className="section-y">
