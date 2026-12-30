@@ -51,7 +51,7 @@ export const AppPage = () => (
       </div>
     </section>
     <section className="section-y">
-      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[300px_1fr] desk:grid-cols-[400px_1fr] lg:gap-14 desk:gap-24">
         <h2 className="t-h3">Fair questions about an app that is not there</h2>
         <Accordion items={appPrivacy} tone="bg-white" />
       </div>

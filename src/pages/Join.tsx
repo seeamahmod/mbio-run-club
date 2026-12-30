@@ -69,11 +69,11 @@ export function JoinPage() {
 
   return (
     <section className="pt-10 pb-18 lg:pt-16 lg:pb-30">
-      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[1fr_620px] lg:gap-16">
+      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[1fr_520px] lg:gap-10 desk:grid-cols-[1fr_620px] desk:gap-16">
         <div className="flex flex-col gap-10">
           <div className="flex flex-col gap-5">
             <Eyebrow>Join</Eyebrow>
-            <h1 className="t-h1 lg:max-desk:text-[60px]">Three questions and you are a runner.</h1>
+            <h1 className="t-h1 lg:max-desk:text-[48px]">Three questions and you are a runner.</h1>
             <p className="t-lead max-w-[460px] text-slate">You were one before, too. This only tells the captains who to look for on Saturday.</p>
           </div>
           <aside aria-label="Your choice" className="max-w-[460px] rounded-card bg-white p-7">

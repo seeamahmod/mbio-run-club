@@ -55,7 +55,7 @@ export function StoriesPage() {
               </li>
             ))}
             {pick === "all" && (
-              <li className="flex aspect-[4/3] flex-col items-start justify-between rounded-card bg-white p-7 max-sm:aspect-auto max-sm:gap-8">
+              <li className="flex flex-col items-start justify-between gap-8 self-start rounded-card bg-white p-7 sm:max-lg:col-span-2 lg:aspect-[4/3]">
                 <p className="t-quote">Something happened to you at kilometre nine? We would like to hear it.</p>
                 <MoreLink to="/contact">Tell a captain</MoreLink>
               </li>

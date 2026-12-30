@@ -59,7 +59,7 @@ export function RsvpForm({ cta, when, place, going, allow, start = "social" }: P
     <form ref={form} onSubmit={submit} noValidate className="flex flex-col gap-4">
       <fieldset className="min-w-0">
         <legend className="t-small mb-4 font-medium text-ash">Pick your pace group</legend>
-        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:max-desk:grid-cols-2">
           {groups.map((g) => {
             const open = !allow || allow.includes(g.slug);
             return (

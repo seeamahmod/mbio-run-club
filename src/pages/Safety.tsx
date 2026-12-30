@@ -20,7 +20,7 @@ export const SafetyPage = () => (
         </nav>
         <div className="flex flex-col gap-5">
           {safety.map((s) => (
-            <section key={s.id} id={s.id} className="grid scroll-mt-28 gap-6 rounded-card bg-white p-6 sm:p-9 desk:grid-cols-2 desk:gap-12">
+            <section key={s.id} id={s.id} className="grid gap-6 rounded-card bg-white p-6 sm:p-9 desk:grid-cols-2 desk:gap-12">
               <div>
                 <h2 className="t-h3">{s.title}</h2>
                 <p className="mt-4 text-slate">{s.text}</p>
@@ -32,7 +32,7 @@ export const SafetyPage = () => (
       </div>
     </section>
     <section className="on-dark section-y bg-blue text-white">
-      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[300px_1fr] desk:grid-cols-[400px_1fr] lg:gap-14 desk:gap-24">
         <h2 className="t-h2s">How we treat each other</h2>
         <ul>
           {behaviour.map((b) => (

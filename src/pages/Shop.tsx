@@ -23,7 +23,7 @@ export function ShopPage() {
       </PageHead>
       <section className="pb-18 lg:pb-30">
         <div className="wrap flex flex-col gap-12">
-          <ul key={pick} aria-live="polite" className="panel-in grid grid-cols-1 gap-x-5 gap-y-10 min-[480px]:grid-cols-2 lg:grid-cols-3">
+          <ul key={pick} aria-live="polite" className="panel-in grid grid-cols-1 gap-x-5 gap-y-10 min-[480px]:grid-cols-2 md:grid-cols-3">
             {shown.map((i) => (
               <li key={i.slug}>
                 <Link to={itemPath(i)} className="group block">

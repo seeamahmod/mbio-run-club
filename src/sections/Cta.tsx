@@ -4,13 +4,13 @@ import { Sunrise } from "../components/Sunrise";
 import { Eyebrow } from "../components/ui";
 
 export const Cta = () => (
-  <section data-section="11" id="rsvp" className="scroll-mt-20 py-10">
+  <section data-section="11" id="rsvp" className="-scroll-mt-16 py-10">
     <div className="wrap">
     <div className="on-dark grid overflow-hidden rounded-panel bg-ink text-white lg:grid-cols-[600fr_720fr]">
       <div className="flex flex-col justify-center gap-10 p-6 py-10 sm:p-10 lg:min-h-[688px] lg:gap-12 desk:p-14">
         <div className="flex flex-col gap-5">
           <Eyebrow>Your first run is free</Eyebrow>
-          <h2 className="t-h2 lg:max-desk:text-[52px]">
+          <h2 className="t-h2 lg:max-desk:text-[44px]">
             Saturday, 06:00.
             <br />
             Karura gate.

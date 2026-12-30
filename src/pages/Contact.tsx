@@ -81,8 +81,8 @@ export function ContactPage() {
           </div>
         </div>
       </section>
-      <section id="follow" className="section-y scroll-mt-16 bg-white">
-        <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <section id="follow" className="section-y -scroll-mt-10 bg-white">
+        <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[300px_1fr] desk:grid-cols-[400px_1fr] lg:gap-14 desk:gap-24">
           <div className="flex flex-col gap-4">
             <h2 className="t-h3">Follow along</h2>
             <p className="text-slate">In real life the club would live in these four places. As a concept it has no accounts, so there is nothing to click here.</p>

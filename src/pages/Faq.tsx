@@ -13,7 +13,7 @@ export const FaqPage = () => (
     <section className="pb-18 lg:pb-30">
       <div className="wrap flex flex-col gap-16">
         {faqGroups.map((g, i) => (
-          <div key={g.id} id={g.id} className="grid scroll-mt-28 gap-6 lg:grid-cols-[300px_1fr] lg:gap-16">
+          <div key={g.id} id={g.id} className="grid gap-6 lg:grid-cols-[300px_1fr] lg:gap-16">
             <h2 className="t-h3">{g.title}</h2>
             <Accordion items={g.items} tone="bg-white" first={i === 0 ? 0 : -1} />
           </div>

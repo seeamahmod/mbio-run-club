@@ -5,7 +5,7 @@ import { Chip, DotMark } from "./ui";
 
 export const PaceCard = ({ group, className = "" }: { group: Group; className?: string }) => (
   <Link to={groupPath(group)} data-scale className={`group relative block h-[460px] overflow-hidden rounded-card bg-[#aeb6c2] text-white ${className}`}>
-    <Photo name={group.photo} alt={group.alt} sizes="(width >= 1366px) 315px, (width >= 768px) 46vw, 78vw" position="50% 50%" />
+    <Photo name={group.photo} alt={group.alt} sizes="(width >= 1366px) 315px, (width >= 768px) 46vw, 78vw" position="" className="lg:max-desk:object-[50%_5%]" />
     <span aria-hidden="true" className="shade-card absolute inset-0" />
     <span className="absolute top-5 left-5">
       <Chip>

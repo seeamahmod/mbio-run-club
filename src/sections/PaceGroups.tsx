@@ -20,7 +20,7 @@ export const PaceGroups = () => (
       </SectionHead>
       <div className="relative">
         <Cadence className="absolute inset-x-0 -top-8 lg:-top-10" />
-        <ul data-stagger className="rail -mx-5 gap-4 px-5 max-lg:scroll-px-5 md:mx-0 md:grid md:grid-cols-2 md:gap-5 md:overflow-visible md:px-0 lg:grid-cols-4">
+        <ul data-stagger className="rail -mx-5 gap-4 px-5 max-lg:scroll-px-5 md:mx-0 md:grid md:grid-cols-2 md:gap-5 md:overflow-visible md:px-0 desk:grid-cols-4">
           {groups.map((g) => (
             <li key={g.slug} className="max-md:w-[78vw] max-md:max-w-[315px]">
               <PaceCard group={g} />

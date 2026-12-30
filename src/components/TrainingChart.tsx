@@ -67,10 +67,10 @@ export function TrainingChart() {
           <span className="t-small block text-ash">{next.text}</span>
         </p>
         <div className="flex shrink-0 gap-1.5">
-          <button type="button" aria-label="Previous week" disabled={n === 1} onClick={() => choose(n - 1)} className={step}>
+          <button type="button" aria-label="One week back in the plan" disabled={n === 1} onClick={() => choose(n - 1)} className={step}>
             <ArrowLeftIcon size={16} />
           </button>
-          <button type="button" aria-label="Next week" disabled={n === 12} onClick={() => choose(n + 1)} className={step}>
+          <button type="button" aria-label="One week on in the plan" disabled={n === 12} onClick={() => choose(n + 1)} className={step}>
             <ArrowRightIcon size={16} />
           </button>
         </div>

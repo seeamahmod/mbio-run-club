@@ -50,7 +50,7 @@ export function VolunteerPage() {
           ))}
         </ul>
       </section>
-      <section id="raise-a-hand" className="section-y scroll-mt-16 bg-white">
+      <section id="raise-a-hand" className="section-y -scroll-mt-10 bg-white">
         <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[520px_1fr] lg:gap-20">
           <div className="relative aspect-[4/5] overflow-hidden rounded-panel max-lg:aspect-[4/3] max-lg:w-full">
             <Photo name="behind" alt="Three runners seen from behind at dusk" sizes="(width >= 1024px) 520px, 100vw" />

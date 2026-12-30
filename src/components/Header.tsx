@@ -54,7 +54,7 @@ export function Header() {
         <div className={`wrap flex items-center justify-between transition-[height] duration-500 ease-out-soft lg:grid lg:grid-cols-[1fr_auto_1fr] ${raised ? "h-[72px] lg:h-20" : "h-[76px] lg:h-[100px]"}`}>
           <Logo className="min-h-11 justify-self-start" />
           <nav aria-label="Main" className="hidden lg:block">
-            <ul className="flex gap-7 desk:gap-9">
+            <ul className="flex gap-5 desk:gap-9">
               {mainNav.map((l) => (
                 <li key={l.to}>
                   <NavLink to={l.to} className="link-line block py-1 leading-[1.4] font-medium">

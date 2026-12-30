@@ -59,7 +59,7 @@ export const SectionHead = ({ label, title, children }: { label: string; title: 
       <Eyebrow>{label}</Eyebrow>
       <h2 className="t-h2 text-balance">{title}</h2>
     </div>
-    {children && <div className="flex w-full max-w-[520px] flex-col gap-6 lg:w-[400px] lg:shrink-0">{children}</div>}
+    {children && <div className="flex w-full max-w-[520px] flex-col gap-6 lg:w-[340px] lg:shrink-0 desk:w-[400px]">{children}</div>}
   </div>
 );
 
@@ -107,7 +107,7 @@ export const ConceptNote = ({ children, className = "" }: { children: ReactNode;
 
 /** Text link with an arrow, for the end of a card or a paragraph. */
 export const MoreLink = ({ className = "", children, ...rest }: LinkProps & { className?: string }) => (
-  <Link className={`group/btn inline-flex min-h-11 items-center gap-2 font-semibold ${className}`} {...rest}>
+  <Link className={`group/btn inline-flex min-h-11 shrink-0 items-center gap-2 font-semibold ${className}`} {...rest}>
     {children}
     <ArrowUpRightIcon size={16} className={`shrink-0 ${arrow} group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5`} />
   </Link>

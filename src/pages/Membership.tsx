@@ -80,7 +80,7 @@ export const MembershipPage = () => (
       </div>
     </section>
     <section className="section-y">
-      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <div className="wrap grid grid-cols-1 gap-10 lg:grid-cols-[300px_1fr] desk:grid-cols-[400px_1fr] lg:gap-14 desk:gap-24">
         <div className="flex flex-col items-start gap-5">
           <h2 className="t-h3">Before you get your phone out</h2>
           <MoreLink to="/faq">All questions</MoreLink>

@@ -52,7 +52,7 @@ export const TrainingPage = () => (
       </div>
     </section>
     <section className="section-y">
-      <div className="wrap grid grid-cols-1 gap-12 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <div className="wrap grid grid-cols-1 gap-12 lg:grid-cols-[300px_1fr] desk:grid-cols-[400px_1fr] lg:gap-14 desk:gap-24">
         <div className="flex flex-col items-start gap-6">
           <h2 className="t-h3">Four rules on the fridge</h2>
           <p className="text-slate">Club members get the plan with their own dates and a note from Captain Chebet when they do too much.</p>

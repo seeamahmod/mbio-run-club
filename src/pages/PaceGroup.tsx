@@ -25,7 +25,7 @@ export function PaceGroupPage() {
                 <span className="text-[clamp(5rem,3rem+7vw,9rem)] leading-[0.95] font-semibold tracking-[-0.06em] text-blue">{group.pace}</span>
                 <span className="t-item pb-3">per km</span>
               </p>
-              <p className="t-quote max-w-[480px]">{group.line}</p>
+              <p className="t-quote max-w-[480px] text-balance">{group.line}</p>
             </div>
             <div className="flex max-w-[600px] flex-col gap-4 text-slate">
               {group.about.map((p) => (

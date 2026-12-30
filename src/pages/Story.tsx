@@ -59,7 +59,7 @@ export function StoryPage() {
           <ul className="grid gap-5 md:grid-cols-2">
             {more.map((s) => (
               <li key={s.slug}>
-                <Link to={storyPath(s)} className="grid h-full grid-cols-[112px_1fr] items-center gap-5 rounded-card bg-fog p-3 pr-6 transition-colors duration-300 hover:bg-sky sm:grid-cols-[210px_1fr]">
+                <Link to={storyPath(s)} className="grid h-full grid-cols-[112px_1fr] items-center gap-5 rounded-card bg-fog p-3 pr-6 transition-colors duration-300 hover:bg-sky lg:grid-cols-[210px_1fr]">
                   <span className="relative aspect-[5/4] overflow-hidden rounded-item">
                     <Photo name={s.photo} alt={s.alt} sizes="280px" />
                   </span>

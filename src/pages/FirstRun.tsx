@@ -31,7 +31,7 @@ export const FirstRunPage = () => (
       </div>
     </section>
     <section className="section-y bg-white">
-      <div className="wrap grid grid-cols-1 gap-12 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <div className="wrap grid grid-cols-1 gap-12 lg:grid-cols-[300px_1fr] desk:grid-cols-[400px_1fr] lg:gap-14 desk:gap-24">
         <div className="flex flex-col items-start gap-5">
           <h2 className="t-h3">What you need</h2>
           <p className="text-slate">Less than the shops say. If you can walk to the bus, you can start.</p>

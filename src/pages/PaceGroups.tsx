@@ -14,7 +14,7 @@ export const PaceGroupsPage = () => (
       <ButtonLink to="/pace-finder">Find my pace</ButtonLink>
     </PageHead>
     <section className="pb-18 lg:pb-30">
-      <ul data-stagger className="wrap rail gap-4 max-lg:scroll-px-5 md:grid md:grid-cols-2 md:gap-5 md:overflow-visible lg:grid-cols-4">
+      <ul data-stagger className="wrap rail gap-4 max-lg:scroll-px-5 md:grid md:grid-cols-2 md:gap-5 md:overflow-visible desk:grid-cols-4">
         {groups.map((g) => (
           <li key={g.slug} className="max-md:w-[78vw] max-md:max-w-[315px]">
             <PaceCard group={g} />
@@ -23,7 +23,7 @@ export const PaceGroupsPage = () => (
       </ul>
     </section>
     <section className="section-y bg-white">
-      <div className="wrap grid grid-cols-1 gap-12 lg:grid-cols-[400px_1fr] lg:gap-24">
+      <div className="wrap grid grid-cols-1 gap-12 lg:grid-cols-[300px_1fr] desk:grid-cols-[400px_1fr] lg:gap-14 desk:gap-24">
         <div className="flex flex-col gap-5">
           <h2 className="t-h3">Twelve kilometres, four arrival times</h2>
           <p className="t-lead text-slate">On Saturday every group starts at 06:00. Twenty-four minutes lie between the first and the last runner. That is exactly how long the chai needs.</p>
