@@ -1,0 +1,132 @@
+@import "@fontsource-variable/inter/wght.css";
+@import "lenis/dist/lenis.css";
+@import "tailwindcss";
+
+@theme {
+  /* 1366 = first desktop breakpoint, where the 1320 container sits with 23px margins */
+  --breakpoint-desk: 85.375rem;
+
+  --color-ink: #0d0f14;
+  --color-panel: #1a1d24;
+  --color-edge: #2a2e37;
+  --color-bar: #343a46;
+  --color-slate: #636b78;
+  --color-ash: #9aa1ad;
+  --color-line: #e3e6eb;
+  --color-fog: #f3f4f6;
+  --color-blue: #2b4cff;
+  --color-sky: #dde4ff;
+  --color-orange: #e8603c;
+  /* Orange and green dark enough for small white text, or for small text on white */
+  --color-ember: #c2401d;
+  --color-leaf: #0f7a48;
+  --color-green: #18a565;
+  --color-violet: #7a5af8;
+  --color-mint: #5bd99a;
+  --color-moss: #12301f;
+
+  --font-sans: "Inter Variable", "Arial", sans-serif;
+
+  --radius-tile: 16px;
+  --radius-item: 20px;
+  --radius-row: 24px;
+  --radius-card: 28px;
+  --radius-panel: 32px;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; scroll-padding-top: 104px; }
+  body { overflow-x: clip; background: var(--color-fog); color: var(--color-ink); font-family: var(--font-sans); font-size: 16px; line-height: 1.5; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-blue); outline-offset: 3px; }
+  .on-dark :focus-visible, .on-dark:focus-visible { outline-color: #fff; }
+  input:-webkit-autofill, select:-webkit-autofill, textarea:-webkit-autofill { -webkit-text-fill-color: var(--color-ink); box-shadow: 0 0 0 100px #fff inset; }
+  .on-dark input:-webkit-autofill { -webkit-text-fill-color: #fff; caret-color: #fff; box-shadow: 0 0 0 100px var(--color-panel) inset; }
+}
+
+/* Type scale from the design, fluid below the desktop layout. */
+@utility t-hero { font-weight: 500; font-size: clamp(2.875rem, 1.05rem + 7.6vw, 6.75rem); line-height: 1; letter-spacing: -0.06em; }
+@utility t-h1 { font-weight: 500; font-size: clamp(2.625rem, 1.5rem + 4.6vw, 5.5rem); line-height: 1.02; letter-spacing: -0.055em; text-wrap: balance; }
+@utility t-h2 { font-weight: 500; font-size: clamp(2.125rem, 1.35rem + 3.3vw, 4rem); line-height: 1.12; letter-spacing: -0.04em; }
+@utility t-h2s { font-weight: 500; font-size: clamp(2.125rem, 1.45rem + 2.7vw, 3.5rem); line-height: 1.12; letter-spacing: -0.04em; }
+@utility t-h3 { font-weight: 500; font-size: clamp(1.75rem, 1.4rem + 1.3vw, 2.5rem); line-height: 1.15; letter-spacing: -0.035em; text-wrap: balance; }
+@utility t-num { font-weight: 500; font-size: clamp(2rem, 1.5rem + 1.4vw, 2.75rem); line-height: 1.12; letter-spacing: -0.04em; }
+@utility t-price { font-weight: 500; font-size: clamp(2.5rem, 2.2rem + 0.9vw, 3rem); line-height: 1.12; letter-spacing: -0.04em; }
+@utility t-title { font-weight: 600; font-size: 28px; line-height: 1.12; letter-spacing: -0.03em; }
+@utility t-quote { font-weight: 500; font-size: 24px; line-height: 1.3; letter-spacing: -0.03em; }
+@utility t-item { font-weight: 600; font-size: 20px; line-height: 1.4; letter-spacing: -0.01em; }
+@utility t-label { font-weight: 600; font-size: 18px; line-height: 1.4; letter-spacing: -0.01em; }
+@utility t-lead { font-size: 18px; line-height: 1.5; letter-spacing: -0.01em; }
+@utility t-small { font-size: 14px; line-height: 1.4; }
+@utility t-tiny { font-size: 12px; line-height: 1.4; }
+
+/* Content container: 1320px from 1366 up, fluid padding below. */
+@utility wrap {
+  width: 100%;
+  max-width: 1320px;
+  margin-inline: auto;
+  padding-inline: 20px;
+  @media (width >= 768px) { padding-inline: 32px; }
+  @media (width >= 1024px) { padding-inline: 40px; }
+  @media (width >= 1366px) { padding-inline: 0; }
+}
+
+/* 120px desktop rhythm, scaled down for tablet and mobile. */
+@utility section-y {
+  padding-block: 72px;
+  @media (width >= 768px) { padding-block: 96px; }
+  @media (width >= 1024px) { padding-block: 120px; }
+}
+
+/* Links inside running text. */
+@utility prose-link {
+  font-weight: 500;
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--color-blue);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+}
+
+@utility link-line {
+  background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat;
+  transition: background-size 0.4s var(--ease-out-soft);
+  &:hover, &[aria-current="page"] { background-size: 100% 1px; }
+}
+
+/* Photo shade that carries white text, as in the design. */
+@utility shade-card { background: linear-gradient(to bottom, rgb(8 10 15 / 0) 45%, rgb(8 10 15 / 0.78) 100%); }
+
+/* Sideways list with a visible next card on small screens. */
+@utility rail {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+  & > * { scroll-snap-align: start; flex-shrink: 0; }
+}
+
+/* Dawn: the hero photo starts before sunrise and warms to its real colours. */
+.dawn { opacity: 0; background: linear-gradient(180deg, #0a1230 0%, #101a3a 55%, #1a1a2c 100%); }
+@keyframes dawn { 0% { opacity: 0.62; } 12% { opacity: 0.62; } 100% { opacity: 0; } }
+html.fx .dawn { animation: dawn 1.15s cubic-bezier(0.4, 0, 0.3, 1) both; }
+
+/* Run ticker: one set of runs is as wide as the design's line, four sets fill any screen. */
+@keyframes ticker { to { transform: translate3d(-25%, 0, 0); } }
+html.fx .ticker { animation: ticker 32s linear infinite; }
+.ticker-wrap:hover .ticker { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) {
+  .ticker { width: 100%; justify-content: center; }
+  .ticker > [aria-hidden] { display: none; }
+}
+
+@keyframes menu-in { from { opacity: 0; transform: translateY(-12px); } }
+@keyframes panel-in { from { opacity: 0; transform: translateY(8px); } }
+@utility panel-in { animation: panel-in 0.45s var(--ease-out-soft); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
